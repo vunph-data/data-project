@@ -1,0 +1,30 @@
+sources:
+ - name: costco_databricks
+   database: costco
+   schema: bronze
+   tables:
+     - name: orders
+     - name: customers
+     - name: products
+     - name: order_items
+     - name: stores
+     - name: employees
+
+# {
+#     "source": [
+#         {
+#             "name": "costco_databricks",
+#             "database": "costco",
+#             "schema": "bronze",
+#             "tables": [
+#                 {"name": "orders"},
+#                 {"name": "customers"},
+#                 {"name": "products"},
+#                 {"name": "order_items"},
+#                 {"name": "stores"},
+#                 {"name": "employees"}
+#             ]
+#         }
+#     ],
+# }
+
