@@ -237,6 +237,6 @@ docs/setup.md
 
 # Author
 
-**Nguyen Vu**
+**Vu Nguyen**
 
 Senior Data Engineer 
