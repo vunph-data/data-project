@@ -1,7 +1,21 @@
-airflow/logs/
-airflow/config/airflow.cfg
-costco_project/profiles.yml
-target/
-dbt_packages/
+# Python
+.venv/
 __pycache__/
 *.pyc
+
+# dbt
+target/
+logs/
+dbt_packages/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Local config
+.user.yml
+.env
