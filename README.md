@@ -76,50 +76,10 @@ data-project/
 
 # Data Pipeline
 
-```text
-                PostgreSQL
-                     │
-                 CDC / Extract
-                     │
-                     ▼
+<p align="center">
+  <img src="architecture/datapipeline.png" width="100%">
+</p>
 
-               AWS S3 Landing
-
-                     │
-                     ▼
-
-          Databricks + Delta Lake
-
-       Bronze
-          │
-          ▼
-       Silver
-          │
-          ▼
-     Business OBT
-          │
-          ▼
-        Gold
-
-          ▲
-          │
-
-        dbt Models
-     Tests • Docs • Lineage
-
-          ▲
-          │
-
-     Apache Airflow
-Source Freshness → dbt Run → dbt Test
-
-          │
-          ▼
-
-     Power BI Dashboard
-```
-
----
 
 # Medallion Architecture
 
@@ -189,37 +149,6 @@ This project leverages dbt for:
 - Lineage
 - Snapshots (SCD Type 2)
 
-Example workflow:
-
-```text
-Bronze
-
-↓
-
-dbt Models
-
-↓
-
-Silver
-
-↓
-
-dbt Models
-
-↓
-
-Business OBT
-
-↓
-
-dbt Models
-
-↓
-
-Gold
-```
-
----
 
 # Apache Airflow Workflow
 
