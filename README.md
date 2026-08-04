@@ -265,38 +265,6 @@ Typical KPIs
 
 ---
 
-# Screenshots
-
-## Airflow DAG
-
-> Add screenshot
-
-```
-docs/screenshots/airflow.png
-```
-
----
-
-## dbt Lineage
-
-> Add screenshot
-
-```
-docs/screenshots/dbt-lineage.png
-```
-
----
-
-## Power BI Dashboard
-
-> Add screenshot
-
-```
-docs/screenshots/powerbi.png
-```
-
----
-
 # Local Setup
 
 Please refer to
@@ -343,17 +311,3 @@ docs/setup.md
 **Nguyen Vu**
 
 Senior Data Engineer 
-
-```
-
----
-
-
-```markdown
-![Python](https://img.shields.io/badge/Python-3.12-blue)
-![dbt](https://img.shields.io/badge/dbt-1.11-orange)
-![Databricks](https://img.shields.io/badge/Databricks-Lakehouse-red)
-![Airflow](https://img.shields.io/badge/Airflow-3.x-017CEE)
-![Delta Lake](https://img.shields.io/badge/Delta-Lake-00ADD8)
-![License](https://img.shields.io/badge/License-MIT-green)
-```
